@@ -18,7 +18,7 @@ A classic Caesar Cipher tool built with Python.
 ## How to run
 
 1. Clone the repository
-2. Run python Caesar Cipher.py
+2. Run `python Caesar Cipher.py`
 3. Choose encode or decode, enter your message and shift number
 
 ## Built with
